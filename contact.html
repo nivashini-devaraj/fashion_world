@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- Font Family: Roboto -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+
+    <!--  NAVBAR  -->
+    <nav class="navbar navbar-expand-lg  shadow-sm">
+        <div class="container">
+            <!-- Logo -->
+            <a class="navbar-brand brand-name" href="#">
+                <img src="images/logo.png">
+            </a>
+
+            <!-- Toggle button (mobile) -->
+            <button 
+                class="navbar-toggler" 
+                type="button" 
+                data-bs-toggle="collapse" 
+                data-bs-target="#navbarNav"> 
+        
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Links -->
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto gap-4">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="categories.html">Categories</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link" href="cart.html" > <img src="images/nav-icons (2).png"> </a></li>
+                    <li class="nav-item"><a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#welcomeModal"> <img src="images/nav-icons (1).png"> </a></li>
+                    <li class="nav-item"><a class="nav-link btn login-btn" href="#" data-bs-toggle="modal" data-bs-target="#loginModal">Login</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- LOGIN MODAL -->
+    <div class="modal fade" id="loginModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content custom-modal">
+            <button
+            type="button"
+            class="btn-close modal-close"
+            data-bs-dismiss="modal"
+            aria-label="Close">
+        </button>
+        <div class="modal-body">
+
+            <h2 class="title">LOGIN</h2>
+            <p class="subtitle">How to I started lorem Ipsum dolor At?</p>
+
+            <input type="text" placeholder="Username" class="input-field">
+            <input type="password" placeholder="Password" class="input-field">
+
+            <button class="primary-btn">Login</button>
+
+            <div class="divider">or continue with</div>
+
+            <button class="social-btn google">Continue with Google</button>
+            <button class="social-btn apple">Continue with Apple</button>
+
+        </div>
+        </div>
+    </div>
+    </div>
+
+    <!-- WELCOME MODAL -->
+    <div class="modal fade" id="welcomeModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content custom-modal">
+        <button
+            type="button"
+            class="btn-close modal-close"
+            data-bs-dismiss="modal"
+            aria-label="Close">
+        </button>
+        <div class="modal-body text-center">
+
+            <h2 class="welcome-title">Welcome to</h2>
+            <h3 class="brand">Luxury Fashion World</h3>
+
+            <p class="subtitle">Please Enter Your Mobile Number</p>
+
+            <div class="phone-input">
+            <span>+91</span>
+            <input type="text" placeholder="Mobile number">
+            </div>
+
+            <a href="#" class="email-link">Use E-Mail</a>
+
+            <p class="terms">
+            This site is protected by reCAPTCHA and the Google
+            <a href="#">Privacy Policy</a> and
+            <a href="#">Terms of Service</a> apply.
+            </p>
+
+            <button class="primary-btn">Continue</button>
+
+        </div>
+        </div>
+    </div>
+    </div>
+
+
+
+
+
+
+    <!--   CONTACT FORM SECTION   -->
+    <section class="contact-section">
+        <h2 class="section-title">Contact Us</h2>
+
+        <div class="contact-card">
+            <h3>
+                Contact <span>Us</span>
+            </h3>
+            <p class="subtitle">Let's get in touch!</p>
+
+            <form>
+                <div class="form-group">
+                    <input type="text" placeholder="Name">
+                </div>
+
+                <div class="form-group">
+                    <input type="email" placeholder="Email">
+                </div>
+
+                <div class="form-group">
+                    <input type="text" placeholder="Contact">
+                </div>
+
+                <div class="checkbox-group">
+                    <input type="checkbox" id="newsletter">
+                    <label for="newsletter">
+                        I would like to receive newsletter
+                    </label>
+                </div>
+
+                <button type="submit" class="submit-btn">Submit</button>
+            </form>
+        </div>
+    </section>
+
+
+    <!--   FOOTER   -->
+    <footer class="footer">
+        <div class="footer-container">
+
+            <!-- Brand -->
+            <div class="footer-col">
+                <h3>LUXE.</h3>
+                <p>
+                    Premium fashion for the modern connoisseur.
+                    Elevate your style with our curated collections.
+                </p>
+
+                <div class="social-icons">
+                    <span> <img src="images/social-icons (1).png"> </span>
+                    <span><img src="images/social-icons (2).png"> </span>
+                    <span><img src="images/social-icons (3).png"> </span>
+                    <span><img src="images/social-icons (4).png"> </span>
+                </div>
+            </div>
+
+            <!-- Shop -->
+            <div class="footer-col">
+                <h4>Shop</h4>
+                <ul>
+                    <li>Women</li>
+                    <li>Men</li>
+                    <li>Accessories</li>
+                    <li>New Arrivals</li>
+                    <li>Sale</li>
+                </ul>
+            </div>
+
+            <!-- Help -->
+            <div class="footer-col">
+                <h4>Help</h4>
+                <ul>
+                    <li>Customer Service</li>
+                    <li>My Account</li>
+                    <li>Find a Store</li>
+                    <li>Shipping & Returns</li>
+                    <li>FAQ</li>
+                </ul>
+            </div>
+
+            <!-- About -->
+            <div class="footer-col">
+                <h4>About</h4>
+                <ul>
+                    <li>Our Story</li>
+                    <li>Careers</li>
+                    <li>Corporate Responsibility</li>
+                    <li>Press</li>
+                </ul>
+            </div>
+
+        </div>
+    </footer>
+
+
+
+
+<!-- Bootstrap JS -->
+<script 
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js">
+</script>
+
+</body>
+</html>
